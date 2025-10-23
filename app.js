@@ -1,8 +1,9 @@
 // Config: point to Google Sheets "Published CSV" URLs.
 // How to get these: File -> Share -> Publish to web -> select sheet -> CSV
 const CONFIG = {
-  teamsCsv: "https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID/export?format=csv&gid=TEAMS_GID",
-  parksCsv: "https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID/export?format=csv&gid=PARKS_GID"
+  racesCsv: "https://docs.google.com/spreadsheets/d/1l9jwzfWLfL2E7JlJHls561lOlL-mjexAv21T_-XbwhI/edit?usp=sharing",
+  teamCsv: "https://docs.google.com/spreadsheets/d/1zSS6CW1NyB5VxKvZ8qihrLlo0-bdCBRXi3eNPQ1rnwk/edit?usp=sharing"
+  parksCsv: "https://docs.google.com/spreadsheets/d/1_3ttds3qdJeBjp4sTc1H6KT0_x5N3fOAfAiQN4gmuO8/edit?usp=sharing"
 };
 
 // Globals
